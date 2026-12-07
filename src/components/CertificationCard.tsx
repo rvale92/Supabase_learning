@@ -34,7 +34,7 @@ export default function CertificationCard({ certification, onClick }: Certificat
               mb: 2
             }}
           >
-            {certification.name}
+            {certification.title}
           </Typography>
           <Box sx={{ mb: 2 }}>
             <Chip

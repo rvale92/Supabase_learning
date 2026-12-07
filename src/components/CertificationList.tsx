@@ -75,7 +75,10 @@ const CertificationList: React.FC = () => {
         {certifications.map((cert) => (
           <Grid item xs={12} sm={6} md={4} key={cert.id}>
             <Box onClick={() => handleCertificationClick(cert)} sx={{ cursor: 'pointer' }}>
-              <CertificationCard certification={cert} />
+              <CertificationCard
+                certification={cert}
+                onClick={() => handleCertificationClick(cert)}
+              />
             </Box>
           </Grid>
         ))}

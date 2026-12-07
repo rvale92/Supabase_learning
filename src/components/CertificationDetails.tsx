@@ -57,7 +57,7 @@ export default function CertificationDetails({ certification, onBack }: Certific
           <ArrowBackIcon />
         </IconButton>
         <Typography variant="h4" component="h1">
-          {certification.name}
+          {certification.title}
         </Typography>
       </Box>
 

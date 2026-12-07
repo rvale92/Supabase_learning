@@ -21,7 +21,7 @@ export default function Header() {
               textDecoration: 'none',
             }}
           >
-            Certification Study Platform
+            RvaleLabs
           </Typography>
 
           <Box sx={{ flexGrow: 1, display: { xs: 'flex', md: 'none' } }}>
@@ -42,7 +42,7 @@ export default function Header() {
               textDecoration: 'none',
             }}
           >
-            CSP
+            RvaleLabs
           </Typography>
         </Toolbar>
       </Container>

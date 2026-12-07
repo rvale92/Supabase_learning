@@ -2,6 +2,7 @@
   "name": "certification-study-platform",
   "private": true,
   "version": "0.1.0",
+  "homepage": "https://rvalelabs.io",
   "type": "module",
   "scripts": {
     "dev": "vite",

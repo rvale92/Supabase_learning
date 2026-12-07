@@ -3,7 +3,7 @@ import type { Database } from '../types/supabase';
 
 export const certificationData = [
   {
-    name: 'JNCIA',
+    title: 'JNCIA',
     code: 'JN0-105',
     description: 'Juniper Networks Certified Internet Associate - Entry-level certification focusing on networking fundamentals and Junos OS',
     vendor: 'Juniper Networks',
@@ -16,7 +16,7 @@ export const certificationData = [
     validity: '36 months'
   },
   {
-    name: 'CCNA',
+    title: 'CCNA',
     code: '200-301',
     description: 'Cisco Certified Network Associate - Comprehensive networking certification covering networking fundamentals, security, automation and programmability',
     vendor: 'Cisco',
@@ -29,7 +29,7 @@ export const certificationData = [
     validity: '36 months'
   },
   {
-    name: 'Security+',
+    title: 'Security+',
     code: 'SY0-601',
     description: 'CompTIA Security+ - Global certification that validates the baseline skills necessary to perform core security functions and pursue an IT security career',
     vendor: 'CompTIA',
@@ -42,7 +42,7 @@ export const certificationData = [
     validity: '36 months'
   },
   {
-    name: 'SC-205',
+    title: 'SC-205',
     code: 'SC-205',
     description: 'Microsoft Security Operations Analyst - Focuses on security monitoring, threat detection, and incident response using Microsoft security technologies',
     vendor: 'Microsoft',
@@ -399,7 +399,7 @@ export const initializeTopics = async (certifications: Database['public']['Table
 
     // Prepare topics data with certification IDs
     const topicsToInsert = certifications.flatMap(cert => {
-      const certTopics = topicsData[cert.name as keyof typeof topicsData] || [];
+      const certTopics = topicsData[cert.title as keyof typeof topicsData] || [];
       return certTopics.map(topic => ({
         certification_id: cert.id,
         title: topic.title,
